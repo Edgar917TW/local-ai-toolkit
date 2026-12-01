@@ -1,0 +1,21 @@
+# generated images / videos
+out/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.mp4
+*.webm
+*.gif
+!examples/*.png
+
+# your own ComfyUI workflows and prompts stay private
+workflows/
+prompts/
+*.workflow.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
